@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "629658933867",
+    "project_id": "eterns-b8f90",
+    "storage_bucket": "eterns-b8f90.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629658933867:android:039e026697b902da322f2e",
+        "android_client_info": {
+          "package_name": "com.eterna"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_95wQ_N9WqxaJ9YEAOFkLWWCm1hJcsvY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
